@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rhume",
+    "mots_cles": "rhume nez qui coule éternuements fatigue mal de gorge léger",
+    "titre": "Symptômes type rhume / refroidissement",
+    "conseils": "Repos, hydratation abondante, lavage nasal à l’eau de mer si besoin. Paracétamol pour la fièvre ou les douleurs selon posologie adulte/enfant. Demandez conseil au pharmacien pour un antihistaminique ou un décongestionnat adapté à votre situation (grossesse, enfants, antécédents).",
+    "avertissement": "Consultez un médecin si fièvre élevée persistante, essoufflement, douleur thoracique, confusion ou aggravation après 3 jours."
+  },
+  {
+    "id": "maux_ventre",
+    "mots_cles": "ventre douleur digestion nausée brûlure estomac",
+    "titre": "Troubles digestifs légers",
+    "conseils": "Fractionner les repas, éviter alcool et excitants. Charbon végétal ou smectite peuvent aider pour troubles bénins. Probiotiques parfois utiles après antibiotique (avis professionnel).",
+    "avertissement": "Urgence si douleur intense, sang dans les selles, vomissements incoercibles ou fièvre : appelez le 15 ou consultez immédiatement."
+  },
+  {
+    "id": "allergie",
+    "mots_cles": "allergie démangeaison éruption pollen piqûre",
+    "titre": "Réactions allergiques cutanées légères",
+    "conseils": "Antihistaminique oral en vente libre (selon âge et contre-indications). Crème apaisante. Éviter le grattage.",
+    "avertissement": "Gonflement des lèvres/langue, sifflement respiratoire, malaise : urgence vitale — 15."
+  },
+  {
+    "id": "douleur",
+    "mots_cles": "mal au dos courbatures migraine tension",
+    "titre": "Douleurs musculaires / céphalées légères",
+    "conseils": "Paracétamol en première intention. Ibuprofène possible si pas de contre-indication (estomac, rein, grossesse). Hydratation, posture, chaleur locale.",
+    "avertissement": "Céphalée brutale « coup de tonnerre », déficit neurologique, douleur thoracique : urgences."
+  }
+]

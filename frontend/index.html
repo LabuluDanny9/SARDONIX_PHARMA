@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SARDONIX PHARMA — Gestion</title>
+    <!-- Polices : chargées ici pour éviter @import dans le CSS (blocage / réseau) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Police unique (Inter) sur toute l’interface -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Optionnel : API — défaut http://127.0.0.1:8002 (python run_api.py) -->
+    <!-- Les styles viennent de bundle.css (esbuild) + ensureCss.js même dossier que bundle.js -->
+    <style>
+      /* Aperçu minimal avant chargement de bundle.css */
+      html {
+        background: #e8f5e9;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(180deg, #e8f5e9 0%, #f5f5f5 28%);
+        color: #212121;
+        font-family: "Inter", system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <p style="padding: 1.5rem; font-family: 'Inter', system-ui, sans-serif; color: #333">
+        Chargement de l’interface…
+      </p>
+    </div>
+    <!-- Ne pas ouvrir ce fichier en double-clic (file://) : les modules ES sont bloqués. Utiliser npm run dev. -->
+    <script>
+      (function () {
+        if (location.protocol === "file:") {
+          document.getElementById("root").innerHTML =
+            '<div style="padding:1.5rem;font-family:system-ui,sans-serif;color:#333;max-width:36rem;line-height:1.5">' +
+            "<strong>Action requise</strong><br/>" +
+            "Ouvrez un terminal dans le dossier <code>frontend</code>, lancez <code>npm run dev</code>, puis ouvrez l’URL affichée " +
+            "(ex. <strong>http://127.0.0.1:5173</strong>). Ne pas ouvrir <code>index.html</code> directement depuis l’explorateur." +
+            "</div>";
+          return;
+        }
+        var s = document.createElement("script");
+        s.type = "module";
+        s.src = "bundle.js";
+        document.body.appendChild(s);
+      })();
+    </script>
+  </body>
+</html>

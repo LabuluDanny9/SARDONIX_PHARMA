@@ -1,0 +1,50 @@
+[
+  {
+    "id": "plaie",
+    "titre": "Petite coupure ou égratignure",
+    "situation": "Saignement léger, peau intacte autour.",
+    "etapes": [
+      "Se laver les mains ou utiliser des gants propres.",
+      "Nettoyer la plaie à l’eau claire et au savon doux.",
+      "Appliquer un antiseptique adapté.",
+      "Protéger avec un pansement stérile ; changer régulièrement."
+    ],
+    "appeler_si": "Saignement qui ne s’arrête pas, plaie profonde, corps étranger, morsure animale, ou signes d’infection (rougeur, chaleur, pus)."
+  },
+  {
+    "id": "brulure",
+    "titre": "Brûlure superficielle",
+    "situation": "Rougeur, douleur, sans cloques étendues.",
+    "etapes": [
+      "Refroidir 10 à 15 minutes sous l’eau tiède (pas glacée).",
+      "Ne pas percer les cloques.",
+      "Couvrir avec un pansement non adhérent si besoin.",
+      "Paracétamol pour la douleur si autorisé."
+    ],
+    "appeler_si": "Brûlure au visage, mains, organes génitaux, grande surface, enfant, ou brûlure chimique/électrique."
+  },
+  {
+    "id": "malaise",
+    "titre": "Malaise vagal (pâleur, sueurs, envie de s’évanouir)",
+    "situation": "Personne consciente, étourdie.",
+    "etapes": [
+      "Allonger la personne, surélever les jambes.",
+      "Défiler col/ceinture, assurer la fraîcheur de l’air.",
+      "Ne rien faire avaler tant qu’elle n’est pas totalement réveillée.",
+      "Surveiller la respiration et la conscience."
+    ],
+    "appeler_si": "Perte de conscience prolongée, douleur thoracique, difficulté à respirer, convulsions (15)."
+  },
+  {
+    "id": "piqure",
+    "titre": "Piqûre d’insecte (locale)",
+    "situation": "Gonflement local, démange.",
+    "etapes": [
+      "Retirer le dard si présent (abeille) sans presser.",
+      "Nettoyer la zone.",
+      "Froid local 10 min ; crème antihistaminique ou voie orale selon avis.",
+      "Surveillance des signes généraux."
+    ],
+    "appeler_si": "Œdème étendu, gêne respiratoire, sensation de gorge qui serre (choc anaphylactique possible)."
+  }
+]

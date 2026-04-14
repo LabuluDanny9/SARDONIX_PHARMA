@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.xlsx.lock
+python-api/data/*.xlsx
+python-api/data/*.xlsx.lock
+python-api/data/users.json
+python-api/data/factures_pdf/
+logs/
+.DS_Store

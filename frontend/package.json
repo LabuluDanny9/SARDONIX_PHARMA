@@ -1,0 +1,20 @@
+{
+  "name": "pharmacie-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild-dev.mjs",
+    "build": "node esbuild-build.mjs",
+    "preview": "npx --yes serve dist -l 5173"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
